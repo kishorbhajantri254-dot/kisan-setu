@@ -58,6 +58,10 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: 'Internal server error' });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, (err) => {
+  if (err) {
+    console.error(`Failed to start KisanSetu API on port ${PORT}:`, err.message);
+    process.exit(1);
+  }
   console.log(`KisanSetu API listening on http://localhost:${PORT}`);
 });
