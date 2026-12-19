@@ -1,26 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #FAF8F3;
-  --color-linen: #F2EDE3;
-  --color-sand: #E5DEC9;
-  --color-sand-dark: #D4CBB1;
-  --color-field: #1B4D3E;
-  --color-field-dark: #133A2E;
-  --color-field-soft: #E8F2ED;
-  --color-sprout: #227446;
-  --color-sprout-soft: #E7F5EC;
-  --color-harvest: #D48B1C;
-  --color-harvest-light: #F2BE5C;
-  --color-harvest-soft: #FEF4DF;
-  --color-harvest-ink: #7A4E0B;
-  --color-terra: #B64635;
-  --color-terra-soft: #FDECE9;
-  --color-river: #24598A;
-  --color-river-soft: #EAF2FA;
-  --color-soil: #1E2620;
-  --color-moss: #5C665E;
+  --color-cream: #FBF9F4;
+  --color-linen: #F3EFE5;
+  --color-sand: #E7E0D0;
+  --color-sand-dark: #D2C7B0;
+  --color-field: #123C2D;
+  --color-field-dark: #0B281E;
+  --color-field-soft: #E6F2EB;
+  --color-sprout: #1F7A4D;
+  --color-sprout-soft: #E6F5EC;
+  --color-harvest: #E08E1B;
+  --color-harvest-light: #F6C564;
+  --color-harvest-soft: #FFF5E1;
+  --color-harvest-ink: #83500A;
+  --color-terra: #C24E32;
+  --color-terra-soft: #FDEEE9;
+  --color-river: #1E5A8A;
+  --color-river-soft: #EBF3FA;
+  --color-soil: #18231D;
+  --color-moss: #5B675E;
 
+  --font-serif: "Fraunces", "Noto Sans Devanagari", Georgia, serif;
   --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
   --font-sans: "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
 }
@@ -31,67 +32,207 @@
     color: var(--color-soil);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
+  }
+
+  body {
+    background-image:
+      radial-gradient(ellipse 65% 45% at 15% -5%, rgba(224, 142, 27, 0.09), transparent 60%),
+      radial-gradient(ellipse 55% 40% at 90% 5%, rgba(31, 122, 77, 0.08), transparent 60%);
+    background-attachment: fixed;
   }
 
   h1, h2, h3, h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.024em;
   }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.03em;
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle diagonal plowed-field pattern for deep green hero panels */
+/* Deep lush forest gradient (used sparingly for premium accent blocks) */
 .field-hero-bg {
   background:
-    radial-gradient(circle at 85% 18%, rgba(242, 190, 92, 0.16) 0%, transparent 45%),
-    radial-gradient(circle at 12% 88%, rgba(125, 209, 157, 0.12) 0%, transparent 40%),
-    repeating-linear-gradient(
-      -52deg,
-      rgba(255, 255, 255, 0.035) 0px,
-      rgba(255, 255, 255, 0.035) 1px,
-      transparent 1px,
-      transparent 28px
-    ),
-    linear-gradient(145deg, #1B4D3E 0%, #153F32 62%, #0F2F25 100%);
+    radial-gradient(circle at 82% 15%, rgba(246, 197, 100, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 8% 85%, rgba(92, 198, 141, 0.16) 0%, transparent 42%),
+    linear-gradient(142deg, #164736 0%, #103527 55%, #0B251B 100%);
 }
 
-/* Soft subtle harvest paper texture for section backgrounds */
+/* Sunlit golden marigold accent card */
+.harvest-card-bg {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.45) 0%, transparent 50%),
+    linear-gradient(145deg, #FFF7E4 0%, #FDEBC4 100%);
+}
+
 .linen-section {
   background:
-    radial-gradient(circle at 100% 0%, rgba(212, 139, 28, 0.06) 0%, transparent 38%),
+    radial-gradient(circle at 0% 100%, rgba(31, 122, 77, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 100% 0%, rgba(224, 142, 27, 0.07) 0%, transparent 38%),
     var(--color-linen);
 }
 
 .card-surface {
-  background: #FFFFFF;
-  border: 1px solid #E5DEC9;
-  border-radius: 1.125rem;
-  box-shadow: 0 2px 12px rgba(30, 38, 32, 0.04);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #E7E0D0;
+  border-radius: 1.375rem;
+  box-shadow: 0 4px 20px -4px rgba(18, 60, 45, 0.05), 0 1px 3px rgba(18, 60, 45, 0.03);
 }
 
 .card-surface-hover {
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.22s ease;
 }
 
 .card-surface-hover:hover {
-  transform: translateY(-2px);
-  border-color: #C7BEA2;
-  box-shadow: 0 10px 26px rgba(27, 77, 62, 0.08);
+  transform: translateY(-4px);
+  border-color: #C7BEA5;
+  box-shadow: 0 18px 36px -12px rgba(18, 60, 45, 0.12), 0 4px 10px rgba(18, 60, 45, 0.04);
 }
 
-/* Nice minimal scrollbar for crop lists */
+/* Smooth glass badge over photos */
+.glass-pill {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 12px 30px -8px rgba(11, 40, 30, 0.22);
+}
+
+/* Smooth scroll-reveal utility */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gentle entrance animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.delay-1 { animation-delay: 0.08s; }
+.delay-2 { animation-delay: 0.16s; }
+.delay-3 { animation-delay: 0.24s; }
+
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-float {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+.animate-float-slow {
+  animation: floatGentle 6.8s ease-in-out infinite 1s;
+}
+
+/* Infinite smooth market rate marquee */
+@keyframes tickerScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 40s linear infinite;
+}
+.ticker-wrap:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Tactile button press */
+.btn-smooth {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.2s ease,
+              box-shadow 0.22s ease;
+}
+.btn-smooth:hover {
+  transform: translateY(-1.5px);
+}
+.btn-smooth:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Custom warm agricultural range slider */
+input[type="range"].harvest-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #123C2D 0%, #E08E1B 100%);
+  outline: none;
+  opacity: 0.92;
+  transition: opacity 0.2s;
+}
+input[type="range"].harvest-slider:hover {
+  opacity: 1;
+}
+input[type="range"].harvest-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid #123C2D;
+  box-shadow: 0 3px 10px rgba(18, 60, 45, 0.28);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+input[type="range"].harvest-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+input[type="range"].harvest-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid #123C2D;
+  box-shadow: 0 3px 10px rgba(18, 60, 45, 0.28);
+  cursor: pointer;
+}
+
 .soft-scroll::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 .soft-scroll::-webkit-scrollbar-thumb {
-  background: #D4CBB1;
+  background: #D2C7B0;
   border-radius: 999px;
 }
 .soft-scroll::-webkit-scrollbar-track {
   background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .animate-fade-up, .animate-float, .animate-float-slow, .ticker-track {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

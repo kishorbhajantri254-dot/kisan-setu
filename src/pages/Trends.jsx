@@ -68,11 +68,11 @@ export default function Trends() {
   const fillId = isRising ? 'trendUpGrad' : 'trendDownGrad';
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-6">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-6 animate-fade-up">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <h1 className="font-display font-extrabold text-2xl sm:text-3xl text-soil">{t('trendsTitle')}</h1>
-          <p className="text-moss mt-1 text-sm sm:text-base">{t('trendsSub')}</p>
+          <h1 className="font-editorial font-bold text-3xl sm:text-4xl text-soil">{t('trendsTitle')}</h1>
+          <p className="text-moss mt-1.5 text-sm sm:text-base">{t('trendsSub')}</p>
         </div>
 
         <div className="inline-flex rounded-xl bg-linen border border-sand p-1 text-sm font-semibold self-start">
