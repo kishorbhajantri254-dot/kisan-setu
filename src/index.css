@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF8F3;
+  --color-linen: #F2EDE3;
+  --color-sand: #E5DEC9;
+  --color-sand-dark: #D4CBB1;
+  --color-field: #1B4D3E;
+  --color-field-dark: #133A2E;
+  --color-field-soft: #E8F2ED;
+  --color-sprout: #227446;
+  --color-sprout-soft: #E7F5EC;
+  --color-harvest: #D48B1C;
+  --color-harvest-light: #F2BE5C;
+  --color-harvest-soft: #FEF4DF;
+  --color-harvest-ink: #7A4E0B;
+  --color-terra: #B64635;
+  --color-terra-soft: #FDECE9;
+  --color-river: #24598A;
+  --color-river-soft: #EAF2FA;
+  --color-soil: #1E2620;
+  --color-moss: #5C665E;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-soil);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle diagonal plowed-field pattern for deep green hero panels */
+.field-hero-bg {
+  background:
+    radial-gradient(circle at 85% 18%, rgba(242, 190, 92, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(125, 209, 157, 0.12) 0%, transparent 40%),
+    repeating-linear-gradient(
+      -52deg,
+      rgba(255, 255, 255, 0.035) 0px,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    linear-gradient(145deg, #1B4D3E 0%, #153F32 62%, #0F2F25 100%);
+}
+
+/* Soft subtle harvest paper texture for section backgrounds */
+.linen-section {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(212, 139, 28, 0.06) 0%, transparent 38%),
+    var(--color-linen);
+}
+
+.card-surface {
+  background: #FFFFFF;
+  border: 1px solid #E5DEC9;
+  border-radius: 1.125rem;
+  box-shadow: 0 2px 12px rgba(30, 38, 32, 0.04);
+}
+
+.card-surface-hover {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.card-surface-hover:hover {
+  transform: translateY(-2px);
+  border-color: #C7BEA2;
+  box-shadow: 0 10px 26px rgba(27, 77, 62, 0.08);
+}
+
+/* Nice minimal scrollbar for crop lists */
+.soft-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.soft-scroll::-webkit-scrollbar-thumb {
+  background: #D4CBB1;
+  border-radius: 999px;
+}
+.soft-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

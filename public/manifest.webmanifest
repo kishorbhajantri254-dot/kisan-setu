@@ -1,0 +1,29 @@
+{
+  "name": "KisanSetu — Market Linkages & Price Discovery",
+  "short_name": "KisanSetu",
+  "description": "Compare Maharashtra APMC crop prices, follow trends, check market arrivals, and connect farmers with buyers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1B4D3E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Compare prices",
+      "url": "/prices",
+      "description": "Compare crop prices across Maharashtra APMCs"
+    },
+    {
+      "name": "Price trends",
+      "url": "/trends",
+      "description": "View historical crop price charts and top movers"
+    }
+  ]
+}
